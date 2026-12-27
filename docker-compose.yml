@@ -1,0 +1,10 @@
+# Optional: real PostgreSQL + MongoDB for the production design.
+# The demo itself runs without Docker (SQLite + JSON documents).
+services:
+  postgres:
+    image: postgres:16
+    environment: { POSTGRES_PASSWORD: demo, POSTGRES_DB: voice_agent }
+    ports: ["5432:5432"]
+  mongo:
+    image: mongo:7
+    ports: ["27017:27017"]

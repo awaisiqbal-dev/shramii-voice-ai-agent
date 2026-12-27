@@ -1,0 +1,6 @@
+# Optional only. The demo runs on the Python standard library alone.
+# Install these to run the same graph on LangGraph / LangChain / LangSmith:
+langgraph
+langchain
+langchain-openai
+langsmith

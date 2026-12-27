@@ -1,0 +1,6 @@
+__pycache__/
+.env
+output/demo.db
+output/shramii-demo.mp4
+*.pdf
+REPLY-EMAIL-DRAFT.md
