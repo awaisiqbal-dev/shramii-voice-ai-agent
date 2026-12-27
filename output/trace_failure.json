@@ -1,0 +1,28 @@
+{
+  "note": "Local trace in LangSmith-style shape. Set LANGSMITH_TRACING=true + LANGSMITH_API_KEY to record real LangSmith traces; replace these links before submitting.",
+  "status": "invalid",
+  "decision": "retry_prompt",
+  "reason": "Wrong key pressed; replay options once, then human if repeated.",
+  "trace": [
+    {
+      "node": "calling_agent",
+      "note": "prompt played: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+      "status": "pending"
+    },
+    {
+      "node": "calling_agent",
+      "note": "keypress='7' -> invalid",
+      "status": "invalid"
+    },
+    {
+      "node": "decision_agent",
+      "note": "retry_prompt: Wrong key pressed; replay options once, then human if repeated.",
+      "status": "invalid"
+    },
+    {
+      "node": "graph",
+      "note": "ran via built-in graph runner (install langgraph for LangGraph)",
+      "status": "invalid"
+    }
+  ]
+}

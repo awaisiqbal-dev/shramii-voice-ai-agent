@@ -1,0 +1,146 @@
+[
+  {
+    "customer": "Asha",
+    "status": "confirmed",
+    "details": {
+      "appliance": "refrigerator",
+      "problem": "Fridge thanda nahi kar raha, near City Mall, subah 9 baje",
+      "landmark": "city mall",
+      "preferred_slot": "09:00",
+      "urgent": false,
+      "vague": false,
+      "language": "hi"
+    },
+    "decision": "book",
+    "reason": "Confirmed for 09:00; slot was free.",
+    "message": "Thank you, your visit tomorrow is confirmed."
+  },
+  {
+    "customer": "Ravi",
+    "status": "confirmed",
+    "details": {
+      "appliance": "air conditioner",
+      "problem": "AC cooling is weak, near Lake Park, 9 am",
+      "landmark": "lake park",
+      "preferred_slot": "09:00",
+      "urgent": false,
+      "vague": false,
+      "language": "en"
+    },
+    "decision": "book",
+    "reason": "Confirmed for 09:00; slot was free.",
+    "message": "Thank you, your visit tomorrow is confirmed."
+  },
+  {
+    "customer": "Meena",
+    "status": "cancelled",
+    "details": {},
+    "decision": "free_slot",
+    "reason": "Cancellation frees the slot for the waiting list.",
+    "message": "Your visit is cancelled. You can rebook anytime."
+  },
+  {
+    "customer": "Kiran",
+    "status": "confirmed",
+    "details": {
+      "appliance": "geyser",
+      "problem": "Geyser paani garam nahi karta, paas Railway Station, 11 baje",
+      "landmark": "railway station",
+      "preferred_slot": "11:00",
+      "urgent": false,
+      "vague": false,
+      "language": "hi"
+    },
+    "decision": "book",
+    "reason": "Confirmed for 11:00; slot was free.",
+    "message": "Thank you, your visit tomorrow is confirmed."
+  },
+  {
+    "customer": "Arjun",
+    "status": "no_answer",
+    "details": {},
+    "decision": "retry_then_waitlist",
+    "reason": "No answer; retry once, then offer slot to waiting list.",
+    "message": "No answer. We will retry once tomorrow morning."
+  },
+  {
+    "customer": "Priya",
+    "status": "confirmed",
+    "details": {
+      "appliance": "television",
+      "problem": "TV screen flickers, opposite Central School, 1 pm",
+      "landmark": "central school",
+      "preferred_slot": "13:00",
+      "urgent": false,
+      "vague": false,
+      "language": "en"
+    },
+    "decision": "book",
+    "reason": "Confirmed for 13:00; slot was free.",
+    "message": "Thank you, your visit tomorrow is confirmed."
+  },
+  {
+    "customer": "Vikram",
+    "status": "reschedule",
+    "details": {
+      "appliance": "refrigerator",
+      "problem": "Fridge door seal is broken, near Bus Stand, shaam 5 baje",
+      "landmark": "bus stand",
+      "preferred_slot": "17:00",
+      "urgent": false,
+      "vague": false,
+      "language": "hi"
+    },
+    "decision": "book",
+    "reason": "Confirmed for 17:00; slot was free.",
+    "message": "No problem, let us pick a new time."
+  },
+  {
+    "customer": "Sana",
+    "status": "confirmed",
+    "details": {
+      "appliance": "air conditioner",
+      "problem": "AC se burning smell aa rahi hai",
+      "landmark": null,
+      "preferred_slot": null,
+      "urgent": true,
+      "vague": true,
+      "language": "hi"
+    },
+    "decision": "human_handoff",
+    "reason": "Urgent safety issue reported; human must call back now.",
+    "message": "That sounds urgent. Please switch off the appliance. A human will call you right away."
+  },
+  {
+    "customer": "Rohan",
+    "status": "confirmed",
+    "details": {
+      "appliance": "air conditioner",
+      "problem": "Washing machine kapde nahi dho rahi, near Post Office, 5 baje",
+      "landmark": "post office",
+      "preferred_slot": "17:00",
+      "urgent": false,
+      "vague": false,
+      "language": "hi"
+    },
+    "decision": "book",
+    "reason": "Confirmed for 17:00; slot was free.",
+    "message": "Thank you, your visit tomorrow is confirmed."
+  },
+  {
+    "customer": "Divya",
+    "status": "confirmed",
+    "details": {
+      "appliance": "geyser",
+      "problem": "Geyser leaks, near Temple Road, evening",
+      "landmark": "temple road",
+      "preferred_slot": "17:00",
+      "urgent": false,
+      "vague": false,
+      "language": "en"
+    },
+    "decision": "book",
+    "reason": "Confirmed for 17:00; slot was free.",
+    "message": "Thank you, your visit tomorrow is confirmed."
+  }
+]

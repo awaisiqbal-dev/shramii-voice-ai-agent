@@ -1,0 +1,33 @@
+{
+  "note": "Local trace in LangSmith-style shape. Set LANGSMITH_TRACING=true + LANGSMITH_API_KEY to record real LangSmith traces; replace these links before submitting.",
+  "status": "confirmed",
+  "decision": "book",
+  "reason": "Confirmed for 09:00; slot was free.",
+  "trace": [
+    {
+      "node": "calling_agent",
+      "note": "prompt played: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+      "status": "pending"
+    },
+    {
+      "node": "calling_agent",
+      "note": "keypress='1' -> confirmed",
+      "status": "confirmed"
+    },
+    {
+      "node": "detail_agent",
+      "note": "structured JSON: {\"appliance\": \"refrigerator\", \"problem\": \"Fridge thanda nahi kar raha, near City Mall, subah 9 baje\", \"landmark\": \"city mall\", \"preferred_slot\": \"09:00\", \"urgent\": false, \"vague\": false, \"language\": \"hi\"}",
+      "status": "confirmed"
+    },
+    {
+      "node": "decision_agent",
+      "note": "book: Confirmed for 09:00; slot was free.",
+      "status": "confirmed"
+    },
+    {
+      "node": "graph",
+      "note": "ran via built-in graph runner (install langgraph for LangGraph)",
+      "status": "confirmed"
+    }
+  ]
+}

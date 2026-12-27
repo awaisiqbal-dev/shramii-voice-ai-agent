@@ -1,0 +1,406 @@
+[
+  {
+    "customer": "Asha",
+    "transcript": "Fridge thanda nahi kar raha, near City Mall, subah 9 baje",
+    "keypress": "1",
+    "extracted_json": {
+      "appliance": "refrigerator",
+      "problem": "Fridge thanda nahi kar raha, near City Mall, subah 9 baje",
+      "landmark": "city mall",
+      "preferred_slot": "09:00",
+      "urgent": false,
+      "vague": false,
+      "language": "hi"
+    },
+    "decision": "book",
+    "reason": "Confirmed for 09:00; slot was free.",
+    "trace": [
+      {
+        "node": "calling_agent",
+        "note": "prompt played: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+        "status": "pending"
+      },
+      {
+        "node": "calling_agent",
+        "note": "keypress='1' -> confirmed",
+        "status": "confirmed"
+      },
+      {
+        "node": "detail_agent",
+        "note": "structured JSON: {\"appliance\": \"refrigerator\", \"problem\": \"Fridge thanda nahi kar raha, near City Mall, subah 9 baje\", \"landmark\": \"city mall\", \"preferred_slot\": \"09:00\", \"urgent\": false, \"vague\": false, \"language\": \"hi\"}",
+        "status": "confirmed"
+      },
+      {
+        "node": "decision_agent",
+        "note": "book: Confirmed for 09:00; slot was free.",
+        "status": "confirmed"
+      },
+      {
+        "node": "graph",
+        "note": "ran via built-in graph runner (install langgraph for LangGraph)",
+        "status": "confirmed"
+      }
+    ]
+  },
+  {
+    "customer": "Ravi",
+    "transcript": "AC cooling is weak, near Lake Park, 9 am",
+    "keypress": "1",
+    "extracted_json": {
+      "appliance": "air conditioner",
+      "problem": "AC cooling is weak, near Lake Park, 9 am",
+      "landmark": "lake park",
+      "preferred_slot": "09:00",
+      "urgent": false,
+      "vague": false,
+      "language": "en"
+    },
+    "decision": "book",
+    "reason": "Confirmed for 09:00; slot was free.",
+    "trace": [
+      {
+        "node": "calling_agent",
+        "note": "prompt played: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+        "status": "pending"
+      },
+      {
+        "node": "calling_agent",
+        "note": "keypress='1' -> confirmed",
+        "status": "confirmed"
+      },
+      {
+        "node": "detail_agent",
+        "note": "structured JSON: {\"appliance\": \"air conditioner\", \"problem\": \"AC cooling is weak, near Lake Park, 9 am\", \"landmark\": \"lake park\", \"preferred_slot\": \"09:00\", \"urgent\": false, \"vague\": false, \"language\": \"en\"}",
+        "status": "confirmed"
+      },
+      {
+        "node": "decision_agent",
+        "note": "book: Confirmed for 09:00; slot was free.",
+        "status": "confirmed"
+      },
+      {
+        "node": "graph",
+        "note": "ran via built-in graph runner (install langgraph for LangGraph)",
+        "status": "confirmed"
+      }
+    ]
+  },
+  {
+    "customer": "Meena",
+    "transcript": "",
+    "keypress": "2",
+    "extracted_json": {},
+    "decision": "free_slot",
+    "reason": "Cancellation frees the slot for the waiting list.",
+    "trace": [
+      {
+        "node": "calling_agent",
+        "note": "prompt played: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+        "status": "pending"
+      },
+      {
+        "node": "calling_agent",
+        "note": "keypress='2' -> cancelled",
+        "status": "cancelled"
+      },
+      {
+        "node": "decision_agent",
+        "note": "free_slot: Cancellation frees the slot for the waiting list.",
+        "status": "cancelled"
+      },
+      {
+        "node": "graph",
+        "note": "ran via built-in graph runner (install langgraph for LangGraph)",
+        "status": "cancelled"
+      }
+    ]
+  },
+  {
+    "customer": "Kiran",
+    "transcript": "Geyser paani garam nahi karta, paas Railway Station, 11 baje",
+    "keypress": "1",
+    "extracted_json": {
+      "appliance": "geyser",
+      "problem": "Geyser paani garam nahi karta, paas Railway Station, 11 baje",
+      "landmark": "railway station",
+      "preferred_slot": "11:00",
+      "urgent": false,
+      "vague": false,
+      "language": "hi"
+    },
+    "decision": "book",
+    "reason": "Confirmed for 11:00; slot was free.",
+    "trace": [
+      {
+        "node": "calling_agent",
+        "note": "prompt played: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+        "status": "pending"
+      },
+      {
+        "node": "calling_agent",
+        "note": "keypress='1' -> confirmed",
+        "status": "confirmed"
+      },
+      {
+        "node": "detail_agent",
+        "note": "structured JSON: {\"appliance\": \"geyser\", \"problem\": \"Geyser paani garam nahi karta, paas Railway Station, 11 baje\", \"landmark\": \"railway station\", \"preferred_slot\": \"11:00\", \"urgent\": false, \"vague\": false, \"language\": \"hi\"}",
+        "status": "confirmed"
+      },
+      {
+        "node": "decision_agent",
+        "note": "book: Confirmed for 11:00; slot was free.",
+        "status": "confirmed"
+      },
+      {
+        "node": "graph",
+        "note": "ran via built-in graph runner (install langgraph for LangGraph)",
+        "status": "confirmed"
+      }
+    ]
+  },
+  {
+    "customer": "Arjun",
+    "transcript": "",
+    "keypress": "",
+    "extracted_json": {},
+    "decision": "retry_then_waitlist",
+    "reason": "No answer; retry once, then offer slot to waiting list.",
+    "trace": [
+      {
+        "node": "calling_agent",
+        "note": "prompt played: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+        "status": "pending"
+      },
+      {
+        "node": "calling_agent",
+        "note": "keypress='' -> no_answer",
+        "status": "no_answer"
+      },
+      {
+        "node": "decision_agent",
+        "note": "retry_then_waitlist: No answer; retry once, then offer slot to waiting list.",
+        "status": "no_answer"
+      },
+      {
+        "node": "graph",
+        "note": "ran via built-in graph runner (install langgraph for LangGraph)",
+        "status": "no_answer"
+      }
+    ]
+  },
+  {
+    "customer": "Priya",
+    "transcript": "TV screen flickers, opposite Central School, 1 pm",
+    "keypress": "1",
+    "extracted_json": {
+      "appliance": "television",
+      "problem": "TV screen flickers, opposite Central School, 1 pm",
+      "landmark": "central school",
+      "preferred_slot": "13:00",
+      "urgent": false,
+      "vague": false,
+      "language": "en"
+    },
+    "decision": "book",
+    "reason": "Confirmed for 13:00; slot was free.",
+    "trace": [
+      {
+        "node": "calling_agent",
+        "note": "prompt played: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+        "status": "pending"
+      },
+      {
+        "node": "calling_agent",
+        "note": "keypress='1' -> confirmed",
+        "status": "confirmed"
+      },
+      {
+        "node": "detail_agent",
+        "note": "structured JSON: {\"appliance\": \"television\", \"problem\": \"TV screen flickers, opposite Central School, 1 pm\", \"landmark\": \"central school\", \"preferred_slot\": \"13:00\", \"urgent\": false, \"vague\": false, \"language\": \"en\"}",
+        "status": "confirmed"
+      },
+      {
+        "node": "decision_agent",
+        "note": "book: Confirmed for 13:00; slot was free.",
+        "status": "confirmed"
+      },
+      {
+        "node": "graph",
+        "note": "ran via built-in graph runner (install langgraph for LangGraph)",
+        "status": "confirmed"
+      }
+    ]
+  },
+  {
+    "customer": "Vikram",
+    "transcript": "Fridge door seal is broken, near Bus Stand, shaam 5 baje",
+    "keypress": "3",
+    "extracted_json": {
+      "appliance": "refrigerator",
+      "problem": "Fridge door seal is broken, near Bus Stand, shaam 5 baje",
+      "landmark": "bus stand",
+      "preferred_slot": "17:00",
+      "urgent": false,
+      "vague": false,
+      "language": "hi"
+    },
+    "decision": "book",
+    "reason": "Confirmed for 17:00; slot was free.",
+    "trace": [
+      {
+        "node": "calling_agent",
+        "note": "prompt played: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+        "status": "pending"
+      },
+      {
+        "node": "calling_agent",
+        "note": "keypress='3' -> reschedule",
+        "status": "reschedule"
+      },
+      {
+        "node": "detail_agent",
+        "note": "structured JSON: {\"appliance\": \"refrigerator\", \"problem\": \"Fridge door seal is broken, near Bus Stand, shaam 5 baje\", \"landmark\": \"bus stand\", \"preferred_slot\": \"17:00\", \"urgent\": false, \"vague\": false, \"language\": \"hi\"}",
+        "status": "reschedule"
+      },
+      {
+        "node": "decision_agent",
+        "note": "book: Confirmed for 17:00; slot was free.",
+        "status": "reschedule"
+      },
+      {
+        "node": "graph",
+        "note": "ran via built-in graph runner (install langgraph for LangGraph)",
+        "status": "reschedule"
+      }
+    ]
+  },
+  {
+    "customer": "Sana",
+    "transcript": "AC se burning smell aa rahi hai",
+    "keypress": "1",
+    "extracted_json": {
+      "appliance": "air conditioner",
+      "problem": "AC se burning smell aa rahi hai",
+      "landmark": null,
+      "preferred_slot": null,
+      "urgent": true,
+      "vague": true,
+      "language": "hi"
+    },
+    "decision": "human_handoff",
+    "reason": "Urgent safety issue reported; human must call back now.",
+    "trace": [
+      {
+        "node": "calling_agent",
+        "note": "prompt played: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+        "status": "pending"
+      },
+      {
+        "node": "calling_agent",
+        "note": "keypress='1' -> confirmed",
+        "status": "confirmed"
+      },
+      {
+        "node": "detail_agent",
+        "note": "structured JSON: {\"appliance\": \"air conditioner\", \"problem\": \"AC se burning smell aa rahi hai\", \"landmark\": null, \"preferred_slot\": null, \"urgent\": true, \"vague\": true, \"language\": \"hi\"}",
+        "status": "confirmed"
+      },
+      {
+        "node": "decision_agent",
+        "note": "human_handoff: Urgent safety issue reported; human must call back now.",
+        "status": "confirmed"
+      },
+      {
+        "node": "graph",
+        "note": "ran via built-in graph runner (install langgraph for LangGraph)",
+        "status": "confirmed"
+      }
+    ]
+  },
+  {
+    "customer": "Rohan",
+    "transcript": "Washing machine kapde nahi dho rahi, near Post Office, 5 baje",
+    "keypress": "1",
+    "extracted_json": {
+      "appliance": "air conditioner",
+      "problem": "Washing machine kapde nahi dho rahi, near Post Office, 5 baje",
+      "landmark": "post office",
+      "preferred_slot": "17:00",
+      "urgent": false,
+      "vague": false,
+      "language": "hi"
+    },
+    "decision": "book",
+    "reason": "Confirmed for 17:00; slot was free.",
+    "trace": [
+      {
+        "node": "calling_agent",
+        "note": "prompt played: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+        "status": "pending"
+      },
+      {
+        "node": "calling_agent",
+        "note": "keypress='1' -> confirmed",
+        "status": "confirmed"
+      },
+      {
+        "node": "detail_agent",
+        "note": "structured JSON: {\"appliance\": \"air conditioner\", \"problem\": \"Washing machine kapde nahi dho rahi, near Post Office, 5 baje\", \"landmark\": \"post office\", \"preferred_slot\": \"17:00\", \"urgent\": false, \"vague\": false, \"language\": \"hi\"}",
+        "status": "confirmed"
+      },
+      {
+        "node": "decision_agent",
+        "note": "book: Confirmed for 17:00; slot was free.",
+        "status": "confirmed"
+      },
+      {
+        "node": "graph",
+        "note": "ran via built-in graph runner (install langgraph for LangGraph)",
+        "status": "confirmed"
+      }
+    ]
+  },
+  {
+    "customer": "Divya",
+    "transcript": "Geyser leaks, near Temple Road, evening",
+    "keypress": "1",
+    "extracted_json": {
+      "appliance": "geyser",
+      "problem": "Geyser leaks, near Temple Road, evening",
+      "landmark": "temple road",
+      "preferred_slot": "17:00",
+      "urgent": false,
+      "vague": false,
+      "language": "en"
+    },
+    "decision": "book",
+    "reason": "Confirmed for 17:00; slot was free.",
+    "trace": [
+      {
+        "node": "calling_agent",
+        "note": "prompt played: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+        "status": "pending"
+      },
+      {
+        "node": "calling_agent",
+        "note": "keypress='1' -> confirmed",
+        "status": "confirmed"
+      },
+      {
+        "node": "detail_agent",
+        "note": "structured JSON: {\"appliance\": \"geyser\", \"problem\": \"Geyser leaks, near Temple Road, evening\", \"landmark\": \"temple road\", \"preferred_slot\": \"17:00\", \"urgent\": false, \"vague\": false, \"language\": \"en\"}",
+        "status": "confirmed"
+      },
+      {
+        "node": "decision_agent",
+        "note": "book: Confirmed for 17:00; slot was free.",
+        "status": "confirmed"
+      },
+      {
+        "node": "graph",
+        "note": "ran via built-in graph runner (install langgraph for LangGraph)",
+        "status": "confirmed"
+      }
+    ]
+  }
+]
